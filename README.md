@@ -14,5 +14,6 @@ I'm Calogero, a software engineer from Italy and Software Architect at Gucci. In
 ### Tools
 
 - [oman-petrol-stations](https://github.com/csanfilippo/oman-petrol-stations) – macOS CLI that maps every petrol station in Oman
+- [oxus](https://github.com/csanfilippo/oxus) – MCP server that exposes macOS Spotlight search to MCP clients
 
 [Website](https://calogerosanfilippo.it) · [LinkedIn](https://www.linkedin.com/in/calogero-sanfilippo) · [Bluesky](https://bsky.app/profile/fripp85.bsky.social) · [CV](https://calogerosanfilippo.it/cv.pdf)
